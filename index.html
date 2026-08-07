@@ -1,72 +1,62 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Perspective</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perspective 🪞</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <main class="container">
+  <div class="floaty">🌸</div>
+  <div class="floaty">✨</div>
+  <div class="floaty">🌿</div>
 
-        <h1>perspective 🪞</h1>
+  <div class="container">
+    <h1>Perspective <span class="wiggle">🪞</span></h1>
+    <p class="subtitle">a soft little space to look at things differently</p>
 
-        <p class="subtitle">
-            A small space to look at difficult thoughts differently.
-        </p>
+    <div class="card">
+      <label for="thoughtInput">what's on your mind? 💭</label>
+      <textarea id="thoughtInput" rows="4" placeholder="type whatever you're thinking..."></textarea>
+      <button id="reflectBtn">✨ look at it differently</button>
+    </div>
 
-        <div class="card">
+    <div id="reflectionSteps" class="hidden">
 
-            <label for="thought">
-                What's on your mind?
-            </label>
+      <div class="card step">
+        <h2>🔍 what are you assuming?</h2>
+        <p class="hint">a thought can feel true without being the whole picture.</p>
+        <textarea class="stepInput" rows="2" placeholder="maybe I'm assuming..."></textarea>
+      </div>
 
-            <textarea
-                id="thought"
-                placeholder="Write the thought that's bothering you..."
-            ></textarea>
+      <div class="card step">
+        <h2>🌱 another perspective</h2>
+        <p class="hint">if a friend told you this, what would you gently say back?</p>
+        <textarea class="stepInput" rows="2" placeholder="I might tell them..."></textarea>
+      </div>
 
-            <button onclick="showPerspective()">
-                Look at it differently
-            </button>
+      <div class="card step">
+        <h2>💫 one tiny next step</h2>
+        <p class="hint">you don't have to solve everything today. what's one small thing you can control?</p>
+        <textarea class="stepInput" rows="2" placeholder="one small thing is..."></textarea>
+      </div>
 
-        </div>
+      <button id="saveBtn">💾 save this reflection</button>
+      <p id="saveMsg"></p>
+    </div>
 
-        <div id="result" class="result hidden">
+    <div class="card history-card">
+      <h2>🗂️ your past reflections</h2>
+      <div id="historyList"></div>
+      <button id="clearBtn">clear all</button>
+    </div>
 
-            <h2>Let's slow it down.</h2>
+  </div>
 
-            <p id="thoughtDisplay"></p>
-
-            <div class="question">
-                <h3>🔍 What are you assuming?</h3>
-                <p>
-                    A thought can feel true without being the complete picture.
-                </p>
-            </div>
-
-            <div class="question">
-                <h3>🌱 Another perspective</h3>
-                <p id="perspectiveText"></p>
-            </div>
-
-            <div class="question">
-                <h3>✨ One tiny next step</h3>
-                <p>
-                    You don't have to solve everything today.
-                    What's one small thing you can control?
-                </p>
-            </div>
-
-        </div>
-
-    </main>
-
-    <script src="script.js"></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
+       
+
+        
