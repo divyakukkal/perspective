@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perspective</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <h1>perspective 🪞</h1>
+
+        <p class="subtitle">
+            A small space to look at difficult thoughts differently.
+        </p>
+
+        <div class="card">
+
+            <label for="thought">
+                What's on your mind?
+            </label>
+
+            <textarea
+                id="thought"
+                placeholder="Write the thought that's bothering you..."
+            ></textarea>
+
+            <button onclick="showPerspective()">
+                Look at it differently
+            </button>
+
+        </div>
+
+        <div id="result" class="result hidden">
+
+            <h2>Let's slow it down.</h2>
+
+            <p id="thoughtDisplay"></p>
+
+            <div class="question">
+                <h3>🔍 What are you assuming?</h3>
+                <p>
+                    A thought can feel true without being the complete picture.
+                </p>
+            </div>
+
+            <div class="question">
+                <h3>🌱 Another perspective</h3>
+                <p id="perspectiveText"></p>
+            </div>
+
+            <div class="question">
+                <h3>✨ One tiny next step</h3>
+                <p>
+                    You don't have to solve everything today.
+                    What's one small thing you can control?
+                </p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
